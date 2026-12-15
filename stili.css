@@ -1,0 +1,433 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  color: #212121;
+  background-color: #ffffff;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Загальний контейнер */
+
+.container {
+  width: 1200px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* Шапка сайту */
+
+.header {
+  border-bottom: 1px solid #eeeeee;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  min-height: 80px;
+}
+
+.header-logo,
+.footer-logo {
+  font-family: "Raleway", sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: #2196f3;
+}
+
+.header-logo-accent {
+  color: #212121;
+}
+
+.header-navigation {
+  margin-left: 90px;
+}
+
+.header-list {
+  display: flex;
+  gap: 40px;
+}
+
+.header-link {
+  display: block;
+  padding: 30px 0;
+  color: #212121;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.header-link:hover,
+.header-link-active {
+  color: #2196f3;
+}
+
+.header-contacts {
+  display: flex;
+  gap: 25px;
+  margin-left: auto;
+}
+
+.header-contact {
+  color: #757575;
+  transition: color 0.3s;
+}
+
+.header-contact:hover {
+  color: #2196f3;
+}
+
+/* Головний екран */
+
+.hero {
+  display: flex;
+  align-items: center;
+  min-height: 500px;
+  background-color: #2f303a;
+  text-align: center;
+}
+
+.hero-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-title {
+  max-width: 700px;
+  margin-bottom: 30px;
+  color: #ffffff;
+  font-size: 44px;
+  font-weight: 900;
+  line-height: 1.36;
+}
+
+.hero-button {
+  display: inline-block;
+  padding: 15px 32px;
+  border-radius: 4px;
+  background-color: #2196f3;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  transition: background-color 0.3s;
+}
+
+.hero-button:hover {
+  background-color: #188ce8;
+}
+
+/* Переваги */
+
+.advantages {
+  padding: 90px 0;
+}
+
+.advantages-list {
+  display: flex;
+  gap: 30px;
+}
+
+.advantages-item {
+  flex: 1;
+}
+
+.advantages-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 110px;
+  margin-bottom: 25px;
+  border-radius: 4px;
+  background-color: #f5f4fa;
+  font-size: 42px;
+}
+
+.advantages-title {
+  margin-bottom: 10px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.advantages-text {
+  color: #757575;
+  line-height: 1.71;
+}
+
+/* Послуги */
+
+.services {
+  padding-bottom: 90px;
+}
+
+.section-title {
+  margin-bottom: 45px;
+  text-align: center;
+  font-size: 36px;
+  line-height: 1.17;
+}
+
+.services-list {
+  display: flex;
+  gap: 30px;
+}
+
+.services-item {
+  flex: 1;
+}
+
+.services-image {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+}
+
+/* Команда */
+
+.team {
+  padding: 90px 0;
+  background-color: #f5f4fa;
+}
+
+.team-list {
+  display: flex;
+  gap: 30px;
+}
+
+.team-item {
+  flex: 1;
+  overflow: hidden;
+  border-radius: 4px;
+  background-color: #ffffff;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  transition: transform 0.3s;
+}
+
+.team-item:hover {
+  transform: translateY(-6px);
+}
+
+.team-image {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+.team-name {
+  margin: 25px 0 10px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.team-position {
+  margin-bottom: 25px;
+  color: #757575;
+  font-size: 16px;
+}
+
+/* Портфоліо */
+
+.portfolio {
+  padding: 90px 0;
+}
+
+.portfolio-title {
+  margin-bottom: 35px;
+  text-align: center;
+  font-size: 36px;
+  line-height: 1.17;
+}
+
+.portfolio-filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 45px;
+}
+
+.portfolio-filter {
+  padding: 10px 22px;
+  border-radius: 4px;
+  background-color: #f5f4fa;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    background-color 0.3s,
+    color 0.3s;
+}
+
+.portfolio-filter:hover {
+  background-color: #2196f3;
+  color: #ffffff;
+}
+
+.portfolio-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.portfolio-card {
+  border: 1px solid #eeeeee;
+  background-color: #ffffff;
+  transition:
+    box-shadow 0.3s,
+    transform 0.3s;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.portfolio-image {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.portfolio-card-info {
+  padding: 20px;
+}
+
+.portfolio-card-title {
+  margin-bottom: 10px;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.portfolio-card-description {
+  color: #757575;
+  font-size: 16px;
+}
+
+/* Підвал */
+
+.footer {
+  padding: 60px 0;
+  background-color: #2f303a;
+}
+
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.footer-logo-accent {
+  color: #ffffff;
+}
+
+.footer-address {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: #ffffff;
+  font-style: normal;
+  line-height: 1.71;
+}
+
+.footer-contact {
+  color: rgba(255, 255, 255, 0.6);
+  transition: color 0.3s;
+}
+
+.footer-contact:hover {
+  color: #2196f3;
+}
+
+/* Адаптація для телефонів */
+
+@media (max-width: 768px) {
+  .header-container {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 20px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+  }
+
+  .header-navigation {
+    margin-left: 0;
+  }
+
+  .header-contacts {
+    width: 100%;
+    justify-content: center;
+    margin-left: 0;
+  }
+
+  .advantages-list,
+  .services-list,
+  .team-list {
+    flex-wrap: wrap;
+  }
+
+  .advantages-item {
+    flex: 1 1 45%;
+  }
+
+  .services-item,
+  .team-item {
+    flex: 1 1 45%;
+  }
+
+  .hero-title {
+    font-size: 30px;
+  }
+
+  .portfolio-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .header-list {
+    gap: 15px;
+  }
+
+  .header-contacts {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-title {
+    font-size: 26px;
+  }
+
+  .advantages-item,
+  .services-item,
+  .team-item {
+    flex: 1 1 100%;
+  }
+
+  .portfolio-list {
+    grid-template-columns: 1fr;
+  }
+
+  .section-title,
+  .portfolio-title {
+    font-size: 28px;
+  }
+}
