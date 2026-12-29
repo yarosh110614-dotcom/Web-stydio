@@ -431,3 +431,121 @@ img {
     font-size: 28px;
   }
 }
+* {
+  box-sizing: border-box;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.header-container,
+.header__container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navigation,
+.header__nav {
+  display: flex;
+  align-items: center;
+}
+
+.nav-list,
+.header__list {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.contacts-list,
+.header__contacts {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.features-list,
+.advantages__list {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.features-item,
+.advantages__item {
+  flex: 1;
+}
+
+.services-list,
+.work__list {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.services-item,
+.work__item {
+  flex: 1;
+}
+
+.team-list,
+.team__list {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.team-item,
+.team__item {
+  flex: 1;
+  text-align: center;
+}
+
+.social__list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-container,
+.footer__container {
+  display: flex;
+  align-items: baseline;
+  gap: 70px;
+}
+
+@media screen and (max-width: 768px) {
+  .features-list,
+  .advantages__list,
+  .services-list,
+  .work__list,
+  .team-list,
+  .team__list {
+    flex-direction: column;
+  }
+
+  .header-container,
+  .header__container {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .footer-container,
+  .footer__container {
+    flex-direction: column;
+    gap: 30px;
+  }
+}
